@@ -1,0 +1,38 @@
+{
+  "Type": "Generic",
+  "StartState": "Idle",
+  "Appearance": "Player",
+  "MotionControllerList": [
+    {
+      "Type": "Walk",
+      "MaxWalkSpeed": 1,
+      "Gravity": 10,
+      "MaxFallSpeed": 8,
+      "Acceleration": 10
+    }
+  ],
+  "Instructions": [
+    {
+      "Instructions": [
+        {
+          "Sensor": {
+            "Type": "State",
+            "State": "Idle"
+          },
+          "Instructions": [
+            {
+              "Continue": true,
+              "Sensor": {
+                "Type": "Any"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "MaxHealth": 100,
+  "DefaultNPCAttitude": "Ignore",
+  "DefaultPlayerAttitude": "Neutral",
+  "NameTranslationKey": "server.npcRoles.Minecraft_Player.name"
+}

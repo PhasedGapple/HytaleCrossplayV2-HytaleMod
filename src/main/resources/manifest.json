@@ -1,0 +1,9 @@
+{
+  "Group": "org.PhasedGapple",
+  "Name": "HytaleCrossplay",
+  "Version": "1.0.0",
+  "Description": "Let hytale players join your minecraft server!",
+  "Authors": [{"Name": "PhasedGapple"}],
+  "Main": "org.PhasedGapple.hytalecrossplay.HytaleCrossplayPlugin",
+  "LoadOrder": "POSTWORLD"
+}
