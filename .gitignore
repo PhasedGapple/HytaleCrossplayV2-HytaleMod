@@ -20,3 +20,4 @@ server/logs/
 server/world/
 server/.cache/
 .idea/
+server/HytaleServer.jar
